@@ -1,0 +1,4 @@
+cd "Desktop\air drawing"
+
+
+python virtual_painter.py
