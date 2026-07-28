@@ -186,7 +186,7 @@ def draw_dashboard(frame, sel_color_idx, sel_tool, sel_thickness, hover_pt, mode
     cv2.putText(frame, badge_text, (bx, DASH_H - 6),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.45, UI_ACCENT, 1, cv2.LINE_AA)
 
-    hints = "☝ Draw  ✌ Hover  🖐 Clear  🤟 Save  [U]ndo  [Q]uit"
+    hints = " Draw   Hover   Clear   Save  [U]ndo  [Q]uit"
     cv2.putText(frame, hints, (8, DASH_H - 6),
                 cv2.FONT_HERSHEY_SIMPLEX, 0.36, UI_DIM, 1, cv2.LINE_AA)
 
